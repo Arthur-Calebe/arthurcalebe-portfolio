@@ -189,6 +189,26 @@ export const PORTFOLIO_COPY = {
             'Colaboração via Pull Requests, branches e revisão de código no GitHub.',
           ],
         },
+        {
+          id: 'sistema-gaap',
+          category: 'fullstack',
+          year: 'Equipe · IBMEC',
+          title: 'Sistema GAAP — Gestão de Atletas de Alta Performance',
+          shortDesc:
+            'Plataforma full-stack para gestão de treinos e agendamentos de uma academia de esportes de alta performance, unindo API REST em Django e interface em React[cite: p13n-ltm].',
+          tags: ['Python', 'Django', 'DRF', 'React', 'SQLite/MySQL', 'Swagger'],
+          repoUrl: 'https://github.com/Arthur-Calebe',
+          mockupType: 'gaap',
+          problem:
+            'A academia precisava centralizar o controle de treinos, agendamentos e permissões de atletas e equipe técnica, evitando processos manuais e falhas de concorrência nos registros.',
+          solution:
+            'Desenvolvimento de uma arquitetura full-stack com back-end em Python, Django e Django REST Framework (autenticação por token e controle de permissões por perfil), banco de dados relacional (SQLite/MySQL), documentação de API via Swagger (drf-spectacular) e front-end em React.',
+          highlights: [
+            'API RESTful documentada com OpenAPI/Swagger (drf-spectacular) e guia técnico em MkDocs.',
+            'Autenticação baseada em tokens e controle de acesso por papéis (RBAC).',
+            'Integração entre front-end React e persistência relacional com foco em integridade e concorrência.',
+          ],
+        },
       ],
     },
     skills: {
