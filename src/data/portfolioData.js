@@ -80,7 +80,7 @@ export const PORTFOLIO_COPY = {
       metrics: [
         { value: 'IBMEC-RJ', label: 'Engenharia de Software' },
         { value: 'Full-Stack', label: 'Java + React' },
-        { value: '03+', label: 'Projetos Práticos' },
+        { value: '04+', label: 'Projetos Práticos' },
       ],
     },
     about: {
@@ -114,7 +114,8 @@ export const PORTFOLIO_COPY = {
       subtitle:
         'Cada projeto representa um problema real resolvido com foco em organização de código, regras de negócio e experiência do usuário. Clique para inspecionar a arquitetura.',
       filters: [
-        { id: 'all', label: 'Todos (3)' },
+        { id: 'all', label: 'Todos (4)' },
+        { id: 'fullstack', label: 'Full-Stack' },
         { id: 'web', label: 'Front-end & Web' },
         { id: 'java', label: 'Java & POO' },
       ],
@@ -195,7 +196,7 @@ export const PORTFOLIO_COPY = {
           year: 'Equipe · IBMEC',
           title: 'Sistema GAAP — Gestão de Atletas de Alta Performance',
           shortDesc:
-            'Plataforma full-stack para gestão de treinos e agendamentos de uma academia de esportes de alta performance, unindo API REST em Django e interface em React[cite: p13n-ltm].',
+            'Plataforma full-stack para gestão de treinos e agendamentos de uma academia de esportes de alta performance, unindo API REST em Django e interface em React.',
           tags: ['Python', 'Django', 'DRF', 'React', 'SQLite/MySQL', 'Swagger'],
           repoUrl: 'https://github.com/Projetos-de-Extensao/PBE_26.2_8002_III',
           mockupType: 'gaap',
@@ -441,7 +442,7 @@ export const PORTFOLIO_COPY = {
       metrics: [
         { value: 'IBMEC-RJ', label: 'Software Engineering' },
         { value: 'Full-Stack', label: 'Java + React' },
-        { value: '03+', label: 'Hands-on Projects' },
+        { value: '04+', label: 'Hands-on Projects' },
       ],
     },
     about: {
@@ -475,7 +476,8 @@ export const PORTFOLIO_COPY = {
       subtitle:
         'Each project tackles a concrete problem with clean code organization, domain logic, and user experience. Click any card to inspect its architecture.',
       filters: [
-        { id: 'all', label: 'All (3)' },
+        { id: 'all', label: 'All (4)' },
+        { id: 'fullstack', label: 'Full-Stack' },
         { id: 'web', label: 'Front-end & Web' },
         { id: 'java', label: 'Java & OOP' },
       ],
@@ -548,6 +550,26 @@ export const PORTFOLIO_COPY = {
             'Complete UI overhaul tailored for institutional clarity.',
             'Modular architecture built around reusable React components.',
             'Team workflow with feature branches, Pull Requests, and reviews.',
+          ],
+        },
+        {
+          id: 'sistema-gaap',
+          category: 'fullstack',
+          year: 'Team · IBMEC',
+          title: 'GAAP System — High-Performance Athlete Management',
+          shortDesc:
+            'Full-stack platform for managing training sessions and scheduling at a high-performance sports academy, combining a Django REST API and React UI.',
+          tags: ['Python', 'Django', 'DRF', 'React', 'SQLite/MySQL', 'Swagger'],
+          repoUrl: 'https://github.com/Projetos-de-Extensao/PBE_26.2_8002_III',
+          mockupType: 'gaap',
+          problem:
+            'The academy needed to centralize training logs, scheduling, and role permissions for athletes and coaching staff, avoiding manual workflows and concurrency conflicts.',
+          solution:
+            'Full-stack architecture featuring a Python, Django, and Django REST Framework back-end (token authentication and role-based permissions), relational database (SQLite/MySQL), Swagger API docs (drf-spectacular), and a React front-end.',
+          highlights: [
+            'RESTful API documented with OpenAPI/Swagger (drf-spectacular) and MkDocs.',
+            'Token-based authentication and role-based access control (RBAC).',
+            'React front-end integrated with relational persistence focused on data integrity and concurrency.',
           ],
         },
       ],

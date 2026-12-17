@@ -56,6 +56,35 @@ export function ProjectMockup({ type }) {
     );
   }
 
+  if (type === 'gaap') {
+    return (
+      <div className="mockup mockup--gaap" aria-hidden="true">
+        <div className="mockup__chrome">
+          <span className="mockup__dot" />
+          <span className="mockup__dot" />
+          <span className="mockup__dot" />
+          <span className="mockup__url">gaap.api · swagger/v1</span>
+        </div>
+        <div className="mockup__gaap-layout">
+          <div className="mockup__gaap-stats">
+            <span className="mockup__badge-mini">GAAP · RBAC</span>
+            <span className="mockup__gaap-chip">DRF · Token Auth</span>
+          </div>
+          <div className="mockup__gaap-endpoint">
+            <span className="mockup__method mockup__method--get">GET</span>
+            <span className="mockup__path">/api/atletas/treinos</span>
+            <span className="mockup__status">200</span>
+          </div>
+          <div className="mockup__gaap-endpoint">
+            <span className="mockup__method mockup__method--post">POST</span>
+            <span className="mockup__path">/api/agendamentos</span>
+            <span className="mockup__status">201</span>
+          </div>
+        </div>
+      </div>
+    );
+  }
+
   return (
     <div className="mockup mockup--acb" aria-hidden="true">
       <div className="mockup__chrome">

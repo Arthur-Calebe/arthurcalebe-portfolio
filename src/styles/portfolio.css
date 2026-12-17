@@ -784,7 +784,7 @@ a {
 /* Projects Grid & Mockups */
 .projects-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 22px;
 }
 
@@ -982,6 +982,73 @@ a {
   border-radius: 5px;
   background: var(--bg-surface);
   border: 1px solid var(--border-subtle);
+}
+
+.mockup__gaap-layout {
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  flex: 1;
+  justify-content: center;
+}
+
+.mockup__gaap-stats {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.mockup__gaap-chip {
+  font-family: var(--font-mono);
+  font-size: 0.64rem;
+  color: var(--amber);
+  padding: 2px 7px;
+  border-radius: 4px;
+  background: var(--amber-soft);
+}
+
+.mockup__gaap-endpoint {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 9px;
+  border-radius: 6px;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-subtle);
+  font-family: var(--font-mono);
+  font-size: 0.67rem;
+}
+
+.mockup__method {
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-weight: 700;
+  font-size: 0.62rem;
+}
+
+.mockup__method--get {
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+.mockup__method--post {
+  background: var(--amber-soft);
+  color: var(--amber);
+}
+
+.mockup__path {
+  color: var(--text-primary);
+  flex: 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.mockup__status {
+  color: var(--accent);
+  font-weight: 600;
 }
 
 .project-card__body {
