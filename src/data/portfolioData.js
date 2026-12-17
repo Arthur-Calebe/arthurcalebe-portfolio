@@ -197,7 +197,7 @@ export const PORTFOLIO_COPY = {
           shortDesc:
             'Plataforma full-stack para gestão de treinos e agendamentos de uma academia de esportes de alta performance, unindo API REST em Django e interface em React[cite: p13n-ltm].',
           tags: ['Python', 'Django', 'DRF', 'React', 'SQLite/MySQL', 'Swagger'],
-          repoUrl: 'https://github.com/Arthur-Calebe',
+          repoUrl: 'https://github.com/Projetos-de-Extensao/PBE_26.2_8002_III',
           mockupType: 'gaap',
           problem:
             'A academia precisava centralizar o controle de treinos, agendamentos e permissões de atletas e equipe técnica, evitando processos manuais e falhas de concorrência nos registros.',
