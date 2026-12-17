@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import avatarImg from './assets/avatar.png';
 import { CommandPalette } from './components/CommandPalette';
 import {
@@ -776,6 +777,8 @@ export default function App() {
           <span>{toast}</span>
         </div>
       )}
+
+      <Analytics />
     </div>
   );
 }
